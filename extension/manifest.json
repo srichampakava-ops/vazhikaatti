@@ -1,0 +1,2 @@
+{"manifest_version":3,"name":"Vazhikaatti Guide (prototype)","version":"0.4.1","permissions":["storage"],"host_permissions":["http://127.0.0.1:8000/*"],"background":{"service_worker":"background.js"},"description":"Finds and highlights the link or button you ask for on a web page.",
+"content_scripts":[{"matches":["http://*/*","https://*/*"],"js":["a11y.js","content.js","forms.js"],"run_at":"document_idle"}]}

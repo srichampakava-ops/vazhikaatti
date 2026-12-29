@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Sample certificate form</title>
+<style>body{font:18px sans-serif;max-width:480px;margin:20px auto;padding:0 12px 200px}label{display:block;margin:12px 0}input{font:inherit;width:100%}.error{color:#a1121f}</style></head><body>
+<h1>Sample income certificate form</h1><p>Test page with sample data. Not a government site.</p>
+<form id="f" novalidate>
+<label>Full name *<input name="name" required></label>
+<label>Full address *<input name="address" required minlength="10"></label>
+<label>Yearly income *<input name="income" type="number" required min="1"></label>
+<label>Address proof<input name="addressproof" type="file"></label>
+<button type="submit">Submit application</button></form>
+<p id="msg" class="error" role="alert"></p>
+<script>f.onsubmit=e=>{e.preventDefault();msg.textContent=f.addressproof.files.length?'Sample application accepted.':'Application rejected: address proof is missing.';};</script>
+</body></html>

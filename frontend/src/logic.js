@@ -1,0 +1,12 @@
+function matchIntent(s){s=String(s).toLowerCase();
+ if(/reject|fix|correct|நிராகரி|திருத்/.test(s))return 'fix';
+ if(/status|track|நிலை/.test(s))return 'status';
+ if(/income|varumanam|வருமான/.test(s))return 'apply';
+ return null;}
+function validate(type,id,v){v=String(v||'').trim();
+ if(!v)return 'required';
+ if(type==='file'&&!/\.(jpe?g|png|pdf)$/i.test(v))return 'filetype';
+ if(type==='number'&&!(Number(v)>0))return 'number';
+ if(id==='address'&&v.length<10)return 'short';
+ return null;}
+if(typeof module!=='undefined')module.exports={matchIntent,validate};

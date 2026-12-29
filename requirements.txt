@@ -1,0 +1,2 @@
+# Python 3.9+. edge-tts needs internet access. No API key needed for speech.
+edge-tts>=7.4.3
